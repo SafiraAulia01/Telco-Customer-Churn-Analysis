@@ -1,4 +1,4 @@
-# 📡 Telco Customer Churn — Prediksi, Segmentasi & Dashboard Streamlit
+# 📡 Telco Customer Churn : Prediksi, Segmentasi & Dashboard Streamlit
 
 Proyek end-to-end pada dataset [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn/data)
 (7.043 pelanggan, 21 kolom):
